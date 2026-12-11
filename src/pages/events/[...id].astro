@@ -57,6 +57,9 @@ const kicker = past ? 'Past event' : event.data.public ? 'Open to the public' : 
         {!past && event.data.registrationUrl && (
           <EventRegister href={event.data.registrationUrl} detailsHref="/events/" detailsLabel="All events" large formNote />
         )}
+        {!past && event.data.ctaUrl && event.data.ctaLabel && (
+          <EventRegister href={event.data.ctaUrl} label={event.data.ctaLabel} external detailsHref="/events/" detailsLabel="All events" large />
+        )}
         {past && <p class="past-note">This event has passed.</p>}
         {!past && <p class="past-note" data-past-note hidden>This event has passed.</p>}
         {past && <p class="event-back"><a class="btn btn-outline" href="/events/">All events</a></p>}
