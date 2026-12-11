@@ -43,6 +43,9 @@ const whenDate = highlight ? formatEventDate(highlight.data.start) : '';
         {highlight.data.registrationUrl && (
           <EventRegister href={highlight.data.registrationUrl} detailsHref={pagePath} />
         )}
+        {!highlight.data.registrationUrl && highlight.data.ctaUrl && highlight.data.ctaLabel && (
+          <EventRegister href={highlight.data.ctaUrl} label={highlight.data.ctaLabel} external detailsHref={pagePath} />
+        )}
       </div>
     </aside>
     <EventClock />

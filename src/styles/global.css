@@ -168,7 +168,8 @@ details.faq p { margin: .75rem 0 0; color: var(--muted); }
 .event-detail .event-feature .prose { max-width: none; margin: 0; text-align: left; }
 .event-detail .event-feature .event-actions { justify-content: flex-start; }
 .event-detail .event-feature .event-form-note { margin-inline: 0; }
-.event-detail .prose ul { list-style: none; margin: 1.1rem 0 1.35rem; padding: .9rem 1.05rem; background: var(--teal-soft); border-radius: 16px; text-align: left; }
+.event-detail .prose ul, .event-detail .prose ol { list-style: none; margin: 1.1rem 0 1.35rem; padding: .9rem 1.05rem; background: var(--teal-soft); border-radius: 16px; text-align: left; }
+.event-detail .prose ol { list-style: decimal; padding-left: 2.4rem; }
 .event-detail .prose li { margin: 0; }
 .event-detail .prose li + li { margin-top: .35rem; }
 .event-share { margin: .2rem 0 1rem; }

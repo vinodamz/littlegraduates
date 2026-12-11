@@ -47,6 +47,9 @@ const schemas = upcoming.map((event) => eventJsonLd(event.data, new URL(eventHre
             <p class="meta">{event.data.location}</p>
             {event.data.excerpt && <p class="excerpt">{event.data.excerpt}</p>}
             {event.data.registrationUrl && <EventRegister href={event.data.registrationUrl} detailsHref={eventHref(event)} formNote />}
+            {event.data.ctaUrl && event.data.ctaLabel && (
+              <EventRegister href={event.data.ctaUrl} label={event.data.ctaLabel} external detailsHref={eventHref(event)} />
+            )}
           </article>
         ))}
       </div>
